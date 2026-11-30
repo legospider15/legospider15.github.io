@@ -1,0 +1,41 @@
+:root {
+    --blue: #0090FF;
+    --darker-blue: #005999;
+    --text: #222222;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: var(--darker-blue);
+    color: var(--text);
+}
+
+a {
+    color: var(--blue);
+}
+
+a:hover {
+    color: var(--darker-blue);
+}
+
+.flex {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.sidebar {
+    background-color: var(--blue);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.main {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.bold {
+    font-weight: bold;
+}
